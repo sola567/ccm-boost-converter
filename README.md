@@ -4,7 +4,9 @@ A continuous conduction mode (CCM) boost converter designed from scratch, simula
 
 Built by Clarence Blay, Electrical Engineering, University of Calgary (December 2026).
 
-![Bench setup](media/bench_setup.jpg)
+Assembled boost converter board
+<img width="1455" height="327" alt="image" src="https://github.com/user-attachments/assets/f3673ce7-fd2e-45be-bfe0-d132ea19f194" />
+
 
 **Status:** built and bench-tested up to 3.5 W output (12 V in, 23.6 V out, about 92% efficient). Full-load test (24 Ω, about 23 W) still to do.
 
@@ -34,6 +36,10 @@ At 12 V in, the MOSFET, diode and inductor all stayed below 24 °C. Output power
 | Switch and diode | IRLZ44N logic-level MOSFET, MBR1060 Schottky |
 | Controller | STM32 NUCLEO-G474RE (TIM2 PWM) |
 | Load range for CCM | 0.075 A to 1.0 A |
+
+PCB layout in KiCad
+<img width="1348" height="797" alt="Screenshot 2026-12-18 220538" src="https://github.com/user-attachments/assets/2e5c2ef2-0193-4c78-ac70-ff2cd0a9a633" />
+
 
 The full design, from hand calculations through LTspice loss analysis and the bench results, is in [docs/boost_converter_writeup.pdf](docs/boost_converter_writeup.pdf).
 
