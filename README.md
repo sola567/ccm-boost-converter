@@ -5,9 +5,12 @@ A continuous conduction mode (CCM) boost converter designed from scratch, simula
 Built by Clarence Blay, Electrical Engineering, University of Calgary (December 2026).
 
 Assembled boost converter board
+
 <img width="1600" height="1200" alt="assembled_board" src="https://github.com/user-attachments/assets/eda26b88-6504-4e2c-981d-f408f372edb3" />
 
+[![Bench test video](https://img.youtube.com/vi/piYCAFn1QgI/0.jpg)](https://youtu.be/piYCAFn1QgI)
 
+*Bench test: 5 V in with PWM off, then PWM on, stepping the input up to 12 V (23.6 V out).*
 
 **Status:** built and bench-tested up to 3.5 W output (12 V in, 23.6 V out, about 92% efficient). Full-load test (24 Ω, about 23 W) still to do.
 
