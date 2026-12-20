@@ -24,7 +24,6 @@ Measured on the bench with a 159.5 Ω load, 20 kHz PWM at 50% duty, MOSFET drive
 
 At 12 V in, the MOSFET, diode and inductor all stayed below 24 °C. Output power is calculated from the measured load resistance, so the efficiency figures are good to a few percent.
 
-![Output at 12 V input](media/vout_12v.jpg)
 
 ## Design
 
